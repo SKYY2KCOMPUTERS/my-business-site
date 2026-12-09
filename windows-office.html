@@ -8,6 +8,14 @@
 <meta name="theme-color" content="#3c1580">
 <link rel="stylesheet" href="assets/styles.css">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<script>
+try {
+  var t = localStorage.getItem("skyy2k-theme");
+  if (t === "dark" || (!t && window.matchMedia("(prefers-color-scheme: dark)").matches)) {
+    document.documentElement.setAttribute("data-theme", "dark");
+  }
+} catch (e) {}
+</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -15,24 +23,31 @@
 <header class="site-header">
   <div class="container header-inner">
     <a class="brand" href="index.html">
-      <img class="brand-logo" src="assets/logo-mark.svg" alt="" width="42" height="42">
+      <img class="brand-logo" src="assets/logo-mark.svg" alt="" width="36" height="36">
       <span class="brand-text">
         <span class="brand-word">SKYY<span class="brand-2k">2K</span></span>
         <small>PC &amp; laptop repairs · Vanderbijlpark</small>
       </span>
     </a>
-    <button class="nav-toggle" aria-expanded="false" aria-controls="nav" aria-label="Open menu">
-      <span></span><span></span><span></span>
-    </button>
-    <nav id="nav" class="nav" aria-label="Main">
-      <a href="index.html">Home</a>
-      <a href="services.html">Services</a>
-      <a href="data-recovery.html">Data recovery</a>
-      <a href="repairs.html">Repairs</a>
-      <a href="windows-office.html" aria-current="page">Windows &amp; Office</a>
-      <a href="about.html">About</a>
-      <a class="nav-cta" href="contact.html">Contact</a>
-    </nav>
+    <div class="header-actions">
+      <nav id="nav" class="nav" aria-label="Main">
+        <a href="index.html">Home</a>
+        <a href="services.html">Services</a>
+        <a href="data-recovery.html">Data recovery</a>
+        <a href="repairs.html">Repairs</a>
+        <a aria-current="page" href="windows-office.html">Windows &amp; Office</a>
+        <a href="about.html">About</a>
+        <a class="nav-cta" href="contact.html">Contact</a>
+      </nav>
+      <button class="theme-toggle" type="button" data-theme-toggle aria-pressed="false" aria-label="Switch to dark mode">
+        <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path stroke-linecap="round" d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32 1.41-1.41"/></svg>
+        <span data-theme-label>Dark</span>
+      </button>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
   </div>
 </header>
 
@@ -41,7 +56,7 @@
   <section class="page-hero">
     <div class="container">
       <p class="breadcrumb"><a href="index.html">Home</a> / Windows &amp; Office</p>
-      <h1>Windows and Office, installed, activated and ready to use.</h1>
+      <h1>Windows and Office, installed, activated and ready to use</h1>
       <p class="lede">Clean installs, proper re-installs with your files backed up first, and drivers that actually work. Every install includes Office, a PDF reader and antivirus — updated and activated before you collect. From R450.</p>
       <div class="btn-row">
         <a class="btn btn--wa" href="https://wa.me/27742587583">WhatsApp us</a>
@@ -88,7 +103,7 @@
         </div>
         <div class="card">
           <h3>Virus removal &amp; tune-up</h3>
-          <p>Pop-ups, browser hijacks, ransomware clean-up and the general "it's gone slow" service. We remove the rubbish, then tell you how it got there and what to change.</p>
+          <p>Pop-ups, browser hijacks, ransomware clean-up and the general slow-machine service. We remove the rubbish, then tell you how it got there and what to change.</p>
           <div class="card-meta">
             <span>From <strong><span class="ph">[[PRICE — virus removal]]</span></strong></span>
             <span class="ph">[[TURNAROUND — clean-up]]</span>
@@ -120,8 +135,8 @@
       </div>
       <ul class="proof">
         <li><strong>Backup first, if there's anything to lose.</strong> We don't wipe a drive without checking what's on it — and telling you what we found.</li>
-        <li><strong>Drivers for your exact model.</strong> Wi-Fi, touchpad, audio, graphics and card readers, so nothing "just doesn't work".</li>
-        <li><strong>Windows updates and a working browser.</strong> Handed over ready to use, not "you'll need to finish setting it up".</li>
+        <li><strong>Drivers for your exact model.</strong> Wi-Fi, touchpad, audio, graphics and card readers, so nothing fails to work after setup.</li>
+        <li><strong>Windows updates and a working browser.</strong> Handed over ready to use, without unfinished setup steps left for you.</li>
         <li><strong>Your files and email put back.</strong> Documents, photos, desktop shortcuts and mail where you expect them.</li>
         <li><strong>A quick walkthrough.</strong> Five minutes at the counter so you know where things are.</li>
         <li><strong><span class="ph">[[WARRANTY — on the installation]]</span>.</strong> If something isn't right after an install, bring it back.</li>
@@ -150,7 +165,7 @@
           </tbody>
         </table>
       </div>
-      <p class="small" style="margin-top:1.1rem"><span class="ph">[[PRICE DISCLAIMER]]</span></p>
+      <p class="small note-gap"><span class="ph">[[PRICE DISCLAIMER]]</span></p>
     </div>
   </section>
 
@@ -190,7 +205,7 @@
         <h2>Book an install</h2>
         <p>Tell us the machine and what you need installed. If you're not sure whether you need a re-install or a repair, send us a message — we'll tell you which it is.</p>
       </div>
-      <div class="btn-row" style="margin-top:0">
+      <div class="btn-row flush-top">
         <a class="btn btn--wa" href="https://wa.me/27742587583">WhatsApp us</a>
         <a class="btn btn--ghost" href="tel:0849600015">Call 084 960 0015</a>
       </div>
@@ -203,14 +218,14 @@
   <div class="container">
     <div class="footer-grid">
       <div class="footer-brand">
-        <a class="brand" href="index.html" style="color:#fff">
-          <img class="brand-logo" src="assets/logo-mark.svg" alt="" width="42" height="42">
+        <a class="brand" href="index.html">
+          <img class="brand-logo" src="assets/logo-mark.svg" alt="" width="36" height="36">
           <span class="brand-text">
-            <span class="brand-word brand-word--footer">SKYY<span class="brand-2k">2K</span></span>
-            <small style="color:#8095aa">PC &amp; laptop repairs · Vanderbijlpark</small>
+            <span class="brand-word">SKYY<span class="brand-2k">2K</span></span>
+            <small>PC &amp; laptop repairs · Vanderbijlpark</small>
           </span>
         </a>
-        <p style="margin-top:1rem">PC &amp; laptop repairs, data recovery, and Windows and Office installations in Vanderbijlpark, Vereeniging, Sasolburg, Meyerton and the Vaal Triangle.</p>
+        <p>PC &amp; laptop repairs, data recovery, and Windows and Office installations in Vanderbijlpark, Vereeniging, Sasolburg, Meyerton and the Vaal Triangle.</p>
       </div>
       <div>
         <h3>Services</h3>
