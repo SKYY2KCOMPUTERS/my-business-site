@@ -8,14 +8,6 @@
 <meta name="theme-color" content="#3c1580">
 <link rel="stylesheet" href="assets/styles.css">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-<script>
-try {
-  var t = localStorage.getItem("skyy2k-theme");
-  if (t === "dark" || (!t && window.matchMedia("(prefers-color-scheme: dark)").matches)) {
-    document.documentElement.setAttribute("data-theme", "dark");
-  }
-} catch (e) {}
-</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -23,41 +15,35 @@ try {
 <header class="site-header">
   <div class="container header-inner">
     <a class="brand" href="index.html">
-      <img class="brand-logo" src="assets/logo-mark.svg" alt="" width="36" height="36">
+      <img class="brand-logo" src="assets/logo-mark.svg" alt="" width="42" height="42">
       <span class="brand-text">
         <span class="brand-word">SKYY<span class="brand-2k">2K</span></span>
         <small>PC &amp; laptop repairs · Vanderbijlpark</small>
       </span>
     </a>
-    <div class="header-actions">
-      <nav id="nav" class="nav" aria-label="Main">
-        <a aria-current="page" href="index.html">Home</a>
-        <a href="services.html">Services</a>
-        <a href="data-recovery.html">Data recovery</a>
-        <a href="repairs.html">Repairs</a>
-        <a href="windows-office.html">Windows &amp; Office</a>
-        <a href="about.html">About</a>
-        <a class="nav-cta" href="contact.html">Contact</a>
-      </nav>
-      <button class="theme-toggle" type="button" data-theme-toggle aria-pressed="false" aria-label="Switch to dark mode">
-        <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
-        <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path stroke-linecap="round" d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32 1.41-1.41"/></svg>
-        <span data-theme-label>Dark</span>
-      </button>
-      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav" aria-label="Open menu">
-        <span></span><span></span><span></span>
-      </button>
-    </div>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="nav" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+    <nav id="nav" class="nav" aria-label="Main">
+      <a href="index.html" aria-current="page">Home</a>
+      <a href="services.html">Services</a>
+      <a href="data-recovery.html">Data recovery</a>
+      <a href="repairs.html">Repairs</a>
+      <a href="windows-office.html">Windows &amp; Office</a>
+      <a href="about.html">About</a>
+      <a class="nav-cta" href="contact.html">Contact</a>
+    </nav>
   </div>
 </header>
 
 <main id="main">
 
+  <!-- ================= HERO ================= -->
   <section class="hero">
     <div class="container hero-grid">
       <div>
         <span class="eyebrow">PC &amp; laptop repairs · Vanderbijlpark</span>
-        <h1>PC and laptop repairs in Vanderbijlpark, done properly</h1>
+        <h1>PC and laptop repairs in Vanderbijlpark, done properly.</h1>
         <p class="lede">Data recovery, screen and hardware repairs, and Windows and Office installations. We assess the machine, tell you the price, and only start once you've said yes.</p>
         <div class="btn-row">
           <a class="btn btn--wa" href="https://wa.me/27742587583">WhatsApp us your problem</a>
@@ -84,11 +70,11 @@ try {
     </div>
   </section>
 
+  <!-- ================= SYMPTOMS ================= -->
   <section class="tight">
     <div class="container">
       <div class="section-head">
-        <h2>Tell us the symptom</h2>
-        <p>If your problem isn't listed, send a message and describe what it's doing.</p>
+        <h2>Tell us the symptom. We've seen it.</h2>
       </div>
       <ul class="chips">
         <li>Laptop won't switch on at all</li>
@@ -105,14 +91,16 @@ try {
         <li>Office says it isn't genuine</li>
         <li>Whole office needs setting up</li>
       </ul>
+      <p class="small" style="margin-top:1.1rem">If your problem isn't listed, it doesn't mean we can't fix it. Send a message and describe what it's doing.</p>
     </div>
   </section>
 
+  <!-- ================= SERVICES ================= -->
   <section>
     <div class="container">
       <div class="section-head">
         <h2>What we fix</h2>
-        <p>Four things we do every week, with a price before we touch anything.</p>
+        <p>Four things we do every week — and a price before we touch anything.</p>
       </div>
       <ul class="cards">
         <li class="card">
@@ -144,7 +132,7 @@ try {
         </li>
         <li class="card">
           <h3>Virus removal &amp; tune-ups</h3>
-          <p>Pop-ups, browser hijacks, ransomware clean-up, and the general slow-machine service. We remove the rubbish and tell you how it got there.</p>
+          <p>Pop-ups, browser hijacks, ransomware clean-up, and the general "it's gone slow" service. We remove the rubbish and tell you how it got there.</p>
           <div class="card-meta">
             <span>From <strong><span class="ph">[[PRICE — virus removal]]</span></strong></span>
             <span class="ph">[[TURNAROUND — clean-up]]</span>
@@ -155,6 +143,7 @@ try {
     </div>
   </section>
 
+  <!-- ================= PROCESS ================= -->
   <section>
     <div class="container">
       <div class="section-head">
@@ -171,8 +160,8 @@ try {
           <p><span class="ph">[[TURNAROUND — assessment]]</span>. You get a price and a realistic completion date before anything is done. The assessment is <span class="ph">[[PRICE — assessment]]</span>, and <span class="ph">[[NO-FEE POLICY]]</span>.</p>
         </li>
         <li>
-          <h3>You approve, then we work</h3>
-          <p>Nothing gets opened, wiped or replaced until you say go. If we find something extra along the way, we stop and ask instead of adding it to the bill.</p>
+          <h3>You approve. We work.</h3>
+          <p>Nothing gets opened, wiped or replaced until you say go. If we find something extra along the way, we stop and ask — we don't just add it to the bill.</p>
         </li>
         <li>
           <h3>Collect, or we bring it to you</h3>
@@ -182,6 +171,7 @@ try {
     </div>
   </section>
 
+  <!-- ================= WHY US ================= -->
   <section>
     <div class="container">
       <div class="section-head">
@@ -197,11 +187,11 @@ try {
     </div>
   </section>
 
+  <!-- ================= REVIEWS ================= -->
   <section>
     <div class="container">
       <div class="section-head">
         <h2>What Vanderbijlpark says</h2>
-        <p>Real customer quotes only.</p>
       </div>
       <div class="reviews">
         <figure class="review">
@@ -217,25 +207,28 @@ try {
           <figcaption><span class="ph">[[FIRST NAME, SUBURB]]</span></figcaption>
         </figure>
       </div>
-      <p class="small note-gap"><a class="link-arrow" href="[[GOOGLE REVIEW LINK]]">Read all reviews on Google</a></p>
+      <p class="small" style="margin-top:1.2rem"><a class="link-arrow" href="[[GOOGLE REVIEW LINK]]">Read all reviews on Google</a></p>
+      <p class="small">Real customer quotes only — we don't write our own.</p>
     </div>
   </section>
 
+  <!-- ================= RECOVERY BAND ================= -->
   <section class="band">
     <div class="container band-inner">
       <div>
         <span class="eyebrow">Data recovery</span>
         <h2>Lost files are a different kind of emergency</h2>
-        <p>Photos of your kids, a dissertation, years of invoices, or a business's only copy of its accounts. If the drive is clicking or the laptop won't boot, <strong>stop using it</strong> — every restart can make recovery harder and more expensive.</p>
+        <p>Photos of your kids, a dissertation, years of invoices, a business's only copy of its accounts. If the drive is clicking or the laptop won't boot, <strong>stop using it</strong> — every restart can make recovery harder and more expensive.</p>
         <p>We assess it, tell you honestly whether it's recoverable, and quote before we touch anything.</p>
       </div>
-      <div class="btn-row flush-top">
+      <div class="btn-row" style="margin-top:0">
         <a class="btn btn--light" href="data-recovery.html">What to do right now</a>
         <a class="btn btn--ghost" href="https://wa.me/27742587583">WhatsApp us</a>
       </div>
     </div>
   </section>
 
+  <!-- ================= OFFICE ================= -->
   <section>
     <div class="container">
       <div class="section-head">
@@ -246,6 +239,7 @@ try {
     </div>
   </section>
 
+  <!-- ================= FAQ ================= -->
   <section>
     <div class="container">
       <div class="section-head">
@@ -276,6 +270,7 @@ try {
     </div>
   </section>
 
+  <!-- ================= VISIT ================= -->
   <section>
     <div class="container">
       <div class="section-head">
@@ -313,14 +308,14 @@ try {
   <div class="container">
     <div class="footer-grid">
       <div class="footer-brand">
-        <a class="brand" href="index.html">
-          <img class="brand-logo" src="assets/logo-mark.svg" alt="" width="36" height="36">
+        <a class="brand" href="index.html" style="color:#fff">
+          <img class="brand-logo" src="assets/logo-mark.svg" alt="" width="42" height="42">
           <span class="brand-text">
-            <span class="brand-word">SKYY<span class="brand-2k">2K</span></span>
-            <small>PC &amp; laptop repairs · Vanderbijlpark</small>
+            <span class="brand-word brand-word--footer">SKYY<span class="brand-2k">2K</span></span>
+            <small style="color:#8095aa">PC &amp; laptop repairs · Vanderbijlpark</small>
           </span>
         </a>
-        <p>PC &amp; laptop repairs, data recovery, and Windows and Office installations in Vanderbijlpark, Vereeniging, Sasolburg, Meyerton and the Vaal Triangle.</p>
+        <p style="margin-top:1rem">PC &amp; laptop repairs, data recovery, and Windows and Office installations in Vanderbijlpark, Vereeniging, Sasolburg, Meyerton and the Vaal Triangle.</p>
       </div>
       <div>
         <h3>Services</h3>

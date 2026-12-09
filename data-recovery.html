@@ -8,14 +8,6 @@
 <meta name="theme-color" content="#3c1580">
 <link rel="stylesheet" href="assets/styles.css">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-<script>
-try {
-  var t = localStorage.getItem("skyy2k-theme");
-  if (t === "dark" || (!t && window.matchMedia("(prefers-color-scheme: dark)").matches)) {
-    document.documentElement.setAttribute("data-theme", "dark");
-  }
-} catch (e) {}
-</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -23,31 +15,24 @@ try {
 <header class="site-header">
   <div class="container header-inner">
     <a class="brand" href="index.html">
-      <img class="brand-logo" src="assets/logo-mark.svg" alt="" width="36" height="36">
+      <img class="brand-logo" src="assets/logo-mark.svg" alt="" width="42" height="42">
       <span class="brand-text">
         <span class="brand-word">SKYY<span class="brand-2k">2K</span></span>
         <small>PC &amp; laptop repairs · Vanderbijlpark</small>
       </span>
     </a>
-    <div class="header-actions">
-      <nav id="nav" class="nav" aria-label="Main">
-        <a href="index.html">Home</a>
-        <a href="services.html">Services</a>
-        <a aria-current="page" href="data-recovery.html">Data recovery</a>
-        <a href="repairs.html">Repairs</a>
-        <a href="windows-office.html">Windows &amp; Office</a>
-        <a href="about.html">About</a>
-        <a class="nav-cta" href="contact.html">Contact</a>
-      </nav>
-      <button class="theme-toggle" type="button" data-theme-toggle aria-pressed="false" aria-label="Switch to dark mode">
-        <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
-        <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path stroke-linecap="round" d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32 1.41-1.41"/></svg>
-        <span data-theme-label>Dark</span>
-      </button>
-      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav" aria-label="Open menu">
-        <span></span><span></span><span></span>
-      </button>
-    </div>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="nav" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+    <nav id="nav" class="nav" aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="services.html">Services</a>
+      <a href="data-recovery.html" aria-current="page">Data recovery</a>
+      <a href="repairs.html">Repairs</a>
+      <a href="windows-office.html">Windows &amp; Office</a>
+      <a href="about.html">About</a>
+      <a class="nav-cta" href="contact.html">Contact</a>
+    </nav>
   </div>
 </header>
 
@@ -56,7 +41,7 @@ try {
   <section class="page-hero">
     <div class="container">
       <p class="breadcrumb"><a href="index.html">Home</a> / Data recovery</p>
-      <h1>Data recovery in Vanderbijlpark — stop using the device first</h1>
+      <h1>Data recovery in Vanderbijlpark — stop using the device first.</h1>
       <p class="lede">If a drive is clicking, a laptop won't boot, or files have disappeared, the most useful thing you can do right now is <strong>turn it off and leave it off.</strong></p>
       <div class="btn-row">
         <a class="btn btn--wa" href="https://wa.me/27742587583">WhatsApp us about your drive</a>
@@ -73,26 +58,28 @@ try {
 
   <section>
     <div class="container">
-      <p class="lede">Not all damage is permanent, but it gets worse with every restart. Reinstalling Windows, running a clean-up tool or clicking repair can turn a recoverable drive into a lost one. Bring it in, or message us and describe what happened — we'll tell you what's realistic before you spend anything.</p>
+      <p class="lede">Not all damage is permanent, but it gets worse with every restart. Reinstalling Windows, running a "clean-up" tool or clicking repair can turn a recoverable drive into a lost one. Bring it in, or message us and describe what happened — we'll tell you what's realistic before you spend anything.</p>
     </div>
   </section>
 
+  <!-- ================= STOP BOX ================= -->
   <section>
     <div class="container">
       <div class="alert">
         <h2>Please don't do any of these</h2>
         <ul>
-          <li><strong>Don't reinstall Windows</strong> or run a factory reset to see if that fixes it. It overwrites the files you're trying to save.</li>
+          <li><strong>Don't reinstall Windows</strong> or run a factory reset to "see if that fixes it". It overwrites the files you're trying to save.</li>
           <li><strong>Don't run disk repair, partition tools or recovery software you downloaded.</strong> Each attempt writes to the drive.</li>
           <li><strong>Don't freeze the drive</strong>, and don't shake or knock it — the old freezer trick makes failing drives worse.</li>
           <li><strong>Don't open the drive yourself.</strong> One speck of dust inside a spinning hard drive is enough to finish it.</li>
           <li><strong>Don't keep switching it on</strong> hoping it works this time. If it powers on, copy the most important files to a working drive immediately — then stop.</li>
         </ul>
       </div>
-      <p class="note-gap">If the machine still works, back up the important stuff now. If it doesn't, unplug it, bag it, and get it assessed.</p>
+      <p style="margin-top:1.2rem">If the machine still works, back up the important stuff now. If it doesn't, unplug it, bag it, and get it assessed.</p>
     </div>
   </section>
 
+  <!-- ================= WHAT WE RECOVER ================= -->
   <section>
     <div class="container">
       <div class="section-head">
@@ -100,7 +87,7 @@ try {
       </div>
       <div class="cards two">
         <div class="card">
-          <ul class="proof single-col">
+          <ul class="proof" style="grid-template-columns:1fr;gap:.75rem">
             <li><strong>Dead or dying hard drives</strong> — clicking, beeping, or not detected at all</li>
             <li><strong>Failing SSDs</strong> — drives that vanish from the system or turn read-only</li>
             <li><strong>Laptops that won't boot</strong> but still hold your data</li>
@@ -109,7 +96,7 @@ try {
           </ul>
         </div>
         <div class="card">
-          <ul class="proof single-col">
+          <ul class="proof" style="grid-template-columns:1fr;gap:.75rem">
             <li><strong>Failed Windows updates</strong> that left a machine unbootable</li>
             <li><strong>Water and liquid damage</strong> — assessed first; chances depend on how long it's been wet</li>
             <li><strong>USB sticks, memory cards and external drives</strong> — photos, videos, work documents</li>
@@ -117,10 +104,11 @@ try {
           </ul>
         </div>
       </div>
-      <p class="small note-gap">If your situation isn't listed, describe it to us. We'd rather tell you honestly on a WhatsApp message that we can't help than have you drive across town for nothing.</p>
+      <p class="small" style="margin-top:1.2rem">If your situation isn't listed, describe it to us. We'd rather tell you honestly on a WhatsApp message that we can't help than have you drive across town for nothing.</p>
     </div>
   </section>
 
+  <!-- ================= PROCESS ================= -->
   <section>
     <div class="container">
       <div class="section-head">
@@ -147,6 +135,7 @@ try {
     </div>
   </section>
 
+  <!-- ================= PRICING ================= -->
   <section>
     <div class="container">
       <div class="section-head">
@@ -167,10 +156,11 @@ try {
           </tbody>
         </table>
       </div>
-      <p class="small note-gap"><span class="ph">[[PRICE DISCLAIMER]]</span></p>
+      <p class="small" style="margin-top:1.1rem"><span class="ph">[[PRICE DISCLAIMER]]</span></p>
     </div>
   </section>
 
+  <!-- ================= LIMITS ================= -->
   <section>
     <div class="container">
       <div class="section-head">
@@ -181,6 +171,7 @@ try {
     </div>
   </section>
 
+  <!-- ================= PRIVACY ================= -->
   <section>
     <div class="container">
       <div class="section-head">
@@ -190,6 +181,7 @@ try {
     </div>
   </section>
 
+  <!-- ================= FAQ ================= -->
   <section>
     <div class="container">
       <div class="section-head">
@@ -224,14 +216,15 @@ try {
     </div>
   </section>
 
+  <!-- ================= CTA ================= -->
   <section class="band">
     <div class="container band-inner">
       <div>
         <h2>The sooner it's off, the better its chances</h2>
         <p>A drive that's been sitting unplugged for a week is usually in better shape than one that's been switched on twenty times. Send us a message with what happened and we'll tell you what to do next.</p>
-        <p class="band-meta"><span class="ph">[[ADDRESS]]</span> · open <span class="ph">[[HOURS]]</span></p>
+        <p class="small" style="color:#9dc4e8;margin-top:.8rem"><span class="ph">[[ADDRESS]]</span> · open <span class="ph">[[HOURS]]</span></p>
       </div>
-      <div class="btn-row flush-top">
+      <div class="btn-row" style="margin-top:0">
         <a class="btn btn--wa" href="https://wa.me/27742587583">WhatsApp us</a>
         <a class="btn btn--ghost" href="tel:0849600015">Call 084 960 0015</a>
       </div>
@@ -244,14 +237,14 @@ try {
   <div class="container">
     <div class="footer-grid">
       <div class="footer-brand">
-        <a class="brand" href="index.html">
-          <img class="brand-logo" src="assets/logo-mark.svg" alt="" width="36" height="36">
+        <a class="brand" href="index.html" style="color:#fff">
+          <img class="brand-logo" src="assets/logo-mark.svg" alt="" width="42" height="42">
           <span class="brand-text">
-            <span class="brand-word">SKYY<span class="brand-2k">2K</span></span>
-            <small>PC &amp; laptop repairs · Vanderbijlpark</small>
+            <span class="brand-word brand-word--footer">SKYY<span class="brand-2k">2K</span></span>
+            <small style="color:#8095aa">PC &amp; laptop repairs · Vanderbijlpark</small>
           </span>
         </a>
-        <p>PC &amp; laptop repairs, data recovery, and Windows and Office installations in Vanderbijlpark, Vereeniging, Sasolburg, Meyerton and the Vaal Triangle.</p>
+        <p style="margin-top:1rem">PC &amp; laptop repairs, data recovery, and Windows and Office installations in Vanderbijlpark, Vereeniging, Sasolburg, Meyerton and the Vaal Triangle.</p>
       </div>
       <div>
         <h3>Services</h3>

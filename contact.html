@@ -8,14 +8,6 @@
 <meta name="theme-color" content="#3c1580">
 <link rel="stylesheet" href="assets/styles.css">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-<script>
-try {
-  var t = localStorage.getItem("skyy2k-theme");
-  if (t === "dark" || (!t && window.matchMedia("(prefers-color-scheme: dark)").matches)) {
-    document.documentElement.setAttribute("data-theme", "dark");
-  }
-} catch (e) {}
-</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -23,31 +15,24 @@ try {
 <header class="site-header">
   <div class="container header-inner">
     <a class="brand" href="index.html">
-      <img class="brand-logo" src="assets/logo-mark.svg" alt="" width="36" height="36">
+      <img class="brand-logo" src="assets/logo-mark.svg" alt="" width="42" height="42">
       <span class="brand-text">
         <span class="brand-word">SKYY<span class="brand-2k">2K</span></span>
         <small>PC &amp; laptop repairs · Vanderbijlpark</small>
       </span>
     </a>
-    <div class="header-actions">
-      <nav id="nav" class="nav" aria-label="Main">
-        <a href="index.html">Home</a>
-        <a href="services.html">Services</a>
-        <a href="data-recovery.html">Data recovery</a>
-        <a href="repairs.html">Repairs</a>
-        <a href="windows-office.html">Windows &amp; Office</a>
-        <a href="about.html">About</a>
-        <a class="nav-cta" aria-current="page" href="contact.html">Contact</a>
-      </nav>
-      <button class="theme-toggle" type="button" data-theme-toggle aria-pressed="false" aria-label="Switch to dark mode">
-        <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
-        <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path stroke-linecap="round" d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32 1.41-1.41"/></svg>
-        <span data-theme-label>Dark</span>
-      </button>
-      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav" aria-label="Open menu">
-        <span></span><span></span><span></span>
-      </button>
-    </div>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="nav" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+    <nav id="nav" class="nav" aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="services.html">Services</a>
+      <a href="data-recovery.html">Data recovery</a>
+      <a href="repairs.html">Repairs</a>
+      <a href="windows-office.html">Windows &amp; Office</a>
+      <a href="about.html">About</a>
+      <a class="nav-cta" href="contact.html" aria-current="page">Contact</a>
+    </nav>
   </div>
 </header>
 
@@ -56,7 +41,7 @@ try {
   <section class="page-hero">
     <div class="container">
       <p class="breadcrumb"><a href="index.html">Home</a> / Contact</p>
-      <h1>Bring it in, or send us a message</h1>
+      <h1>Bring it in, or send us a message.</h1>
       <p class="lede">WhatsApp is the fastest way to reach us — send a photo of the machine and a sentence about what it's doing. We reply within one working day, and usually within an hour during business hours.</p>
       <div class="btn-row">
         <a class="btn btn--wa" href="https://wa.me/27742587583">WhatsApp us</a>
@@ -80,11 +65,11 @@ try {
             <li><strong>After hours</strong>Message us anyway — we'll answer when we open. If a drive is failing, don't switch it on in the meantime.</li>
           </ul>
 
-          <div class="map-placeholder note-gap">
+          <div class="map-placeholder" style="margin-top:1.4rem">
             <p><strong>Google Map goes here</strong><br>Embed the map for <span class="ph">[[ADDRESS]]</span> so directions work on a phone.</p>
           </div>
 
-          <div class="warn-ph note-gap">
+          <div class="warn-ph" style="margin-top:1.4rem">
             <strong>What to bring:</strong> the charger, the device, and any login details we'll need. If the machine still switches on, back up what you can first. If it doesn't, don't keep trying — bring it in.
           </div>
         </div>
@@ -136,7 +121,7 @@ try {
       <div class="cards three">
         <div class="card">
           <h3>Laptop won't power on?</h3>
-          <p>Try a different charger or socket first, then stop. Don't open it to have a look — that's how a cheap fix becomes an expensive one.</p>
+          <p>Try a different charger or socket first, then stop. Don't open it to "have a look" — that's how a cheap fix becomes an expensive one.</p>
         </div>
         <div class="card">
           <h3>Lost files?</h3>
@@ -156,7 +141,7 @@ try {
         <h2>In a hurry?</h2>
         <p>Call. If we're at the bench with a machine open we may not pick up immediately, but we return missed calls the same day.</p>
       </div>
-      <div class="btn-row flush-top">
+      <div class="btn-row" style="margin-top:0">
         <a class="btn btn--light" href="tel:0849600015">Call 084 960 0015</a>
         <a class="btn btn--ghost" href="https://wa.me/27742587583">WhatsApp</a>
       </div>
@@ -169,14 +154,14 @@ try {
   <div class="container">
     <div class="footer-grid">
       <div class="footer-brand">
-        <a class="brand" href="index.html">
-          <img class="brand-logo" src="assets/logo-mark.svg" alt="" width="36" height="36">
+        <a class="brand" href="index.html" style="color:#fff">
+          <img class="brand-logo" src="assets/logo-mark.svg" alt="" width="42" height="42">
           <span class="brand-text">
-            <span class="brand-word">SKYY<span class="brand-2k">2K</span></span>
-            <small>PC &amp; laptop repairs · Vanderbijlpark</small>
+            <span class="brand-word brand-word--footer">SKYY<span class="brand-2k">2K</span></span>
+            <small style="color:#8095aa">PC &amp; laptop repairs · Vanderbijlpark</small>
           </span>
         </a>
-        <p>PC &amp; laptop repairs, data recovery, and Windows and Office installations in Vanderbijlpark, Vereeniging, Sasolburg, Meyerton and the Vaal Triangle.</p>
+        <p style="margin-top:1rem">PC &amp; laptop repairs, data recovery, and Windows and Office installations in Vanderbijlpark, Vereeniging, Sasolburg, Meyerton and the Vaal Triangle.</p>
       </div>
       <div>
         <h3>Services</h3>
